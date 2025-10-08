@@ -1,0 +1,1817 @@
+[
+  {
+    "image": "https://source.unsplash.com/random/400x400/?gaming&sig=1",
+    "title": "NoteEase",
+    "companyName": "BrightDesk",
+    "id": 1,
+    "description": "NoteEase is a modern app by BrightDesk that helps users improve their experience in gaming.",
+    "size": 33,
+    "reviews": 19552,
+    "ratingAvg": 4.2,
+    "downloads": 940932,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 472
+      },
+      {
+        "name": "2 star",
+        "count": 622
+      },
+      {
+        "name": "3 star",
+        "count": 646
+      },
+      {
+        "name": "4 star",
+        "count": 3493
+      },
+      {
+        "name": "5 star",
+        "count": 5240
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?shopping&sig=2",
+    "title": "DriveSafe",
+    "companyName": "NextWave Studios",
+    "id": 2,
+    "description": "DriveSafe is a modern app by NextWave Studios that helps users improve their experience in shopping.",
+    "size": 138,
+    "reviews": 26763,
+    "ratingAvg": 4.9,
+    "downloads": 178486,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 259
+      },
+      {
+        "name": "2 star",
+        "count": 227
+      },
+      {
+        "name": "3 star",
+        "count": 710
+      },
+      {
+        "name": "4 star",
+        "count": 4042
+      },
+      {
+        "name": "5 star",
+        "count": 4454
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?productivity&sig=3",
+    "title": "BudgetBuddy",
+    "companyName": "SoftNova",
+    "id": 3,
+    "description": "BudgetBuddy is a modern app by SoftNova that helps users improve their experience in productivity.",
+    "size": 60,
+    "reviews": 20126,
+    "ratingAvg": 4.2,
+    "downloads": 513448,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 170
+      },
+      {
+        "name": "2 star",
+        "count": 762
+      },
+      {
+        "name": "3 star",
+        "count": 372
+      },
+      {
+        "name": "4 star",
+        "count": 2838
+      },
+      {
+        "name": "5 star",
+        "count": 9926
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?fitness&sig=4",
+    "title": "CryptoTrack",
+    "companyName": "NextWave Studios",
+    "id": 4,
+    "description": "CryptoTrack is a modern app by NextWave Studios that helps users improve their experience in fitness.",
+    "size": 52,
+    "reviews": 13052,
+    "ratingAvg": 4.2,
+    "downloads": 657422,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 397
+      },
+      {
+        "name": "2 star",
+        "count": 309
+      },
+      {
+        "name": "3 star",
+        "count": 1117
+      },
+      {
+        "name": "4 star",
+        "count": 3022
+      },
+      {
+        "name": "5 star",
+        "count": 2566
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=5",
+    "title": "CryptoTrack",
+    "companyName": "BodyLab",
+    "id": 5,
+    "description": "CryptoTrack is a modern app by BodyLab that helps users improve their experience in travel.",
+    "size": 129,
+    "reviews": 16968,
+    "ratingAvg": 4.3,
+    "downloads": 491660,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 408
+      },
+      {
+        "name": "2 star",
+        "count": 701
+      },
+      {
+        "name": "3 star",
+        "count": 448
+      },
+      {
+        "name": "4 star",
+        "count": 4813
+      },
+      {
+        "name": "5 star",
+        "count": 9946
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?education&sig=6",
+    "title": "VisionAR",
+    "companyName": "NextWave Studios",
+    "id": 6,
+    "description": "VisionAR is a modern app by NextWave Studios that helps users improve their experience in education.",
+    "size": 101,
+    "reviews": 3722,
+    "ratingAvg": 4.4,
+    "downloads": 439562,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 283
+      },
+      {
+        "name": "2 star",
+        "count": 436
+      },
+      {
+        "name": "3 star",
+        "count": 441
+      },
+      {
+        "name": "4 star",
+        "count": 4270
+      },
+      {
+        "name": "5 star",
+        "count": 8273
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?food&sig=7",
+    "title": "FitJourney",
+    "companyName": "NextWave Studios",
+    "id": 7,
+    "description": "FitJourney is a modern app by NextWave Studios that helps users improve their experience in food.",
+    "size": 54,
+    "reviews": 20912,
+    "ratingAvg": 3.7,
+    "downloads": 979914,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 375
+      },
+      {
+        "name": "2 star",
+        "count": 316
+      },
+      {
+        "name": "3 star",
+        "count": 506
+      },
+      {
+        "name": "4 star",
+        "count": 1974
+      },
+      {
+        "name": "5 star",
+        "count": 4904
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?sports&sig=8",
+    "title": "TripMate",
+    "companyName": "PixelCraft Ltd",
+    "id": 8,
+    "description": "TripMate is a modern app by PixelCraft Ltd that helps users improve their experience in sports.",
+    "size": 96,
+    "reviews": 20182,
+    "ratingAvg": 4.3,
+    "downloads": 709328,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 243
+      },
+      {
+        "name": "2 star",
+        "count": 770
+      },
+      {
+        "name": "3 star",
+        "count": 743
+      },
+      {
+        "name": "4 star",
+        "count": 2452
+      },
+      {
+        "name": "5 star",
+        "count": 2411
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?food&sig=9",
+    "title": "VisionAR",
+    "companyName": "Visionary Apps",
+    "id": 9,
+    "description": "VisionAR is a modern app by Visionary Apps that helps users improve their experience in food.",
+    "size": 64,
+    "reviews": 2124,
+    "ratingAvg": 4.2,
+    "downloads": 209546,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 193
+      },
+      {
+        "name": "2 star",
+        "count": 321
+      },
+      {
+        "name": "3 star",
+        "count": 610
+      },
+      {
+        "name": "4 star",
+        "count": 5459
+      },
+      {
+        "name": "5 star",
+        "count": 2987
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?productivity&sig=10",
+    "title": "DailyNews",
+    "companyName": "NextWave Studios",
+    "id": 10,
+    "description": "DailyNews is a modern app by NextWave Studios that helps users improve their experience in productivity.",
+    "size": 55,
+    "reviews": 25637,
+    "ratingAvg": 4.8,
+    "downloads": 429867,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 154
+      },
+      {
+        "name": "2 star",
+        "count": 755
+      },
+      {
+        "name": "3 star",
+        "count": 1361
+      },
+      {
+        "name": "4 star",
+        "count": 2761
+      },
+      {
+        "name": "5 star",
+        "count": 10376
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?technology&sig=11",
+    "title": "TripMate",
+    "companyName": "SoftNova",
+    "id": 11,
+    "description": "TripMate is a modern app by SoftNova that helps users improve their experience in technology.",
+    "size": 93,
+    "reviews": 7298,
+    "ratingAvg": 3.6,
+    "downloads": 480327,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 496
+      },
+      {
+        "name": "2 star",
+        "count": 328
+      },
+      {
+        "name": "3 star",
+        "count": 1139
+      },
+      {
+        "name": "4 star",
+        "count": 3762
+      },
+      {
+        "name": "5 star",
+        "count": 5498
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?technology&sig=12",
+    "title": "NoteEase",
+    "companyName": "CodeMind",
+    "id": 12,
+    "description": "NoteEase is a modern app by CodeMind that helps users improve their experience in technology.",
+    "size": 146,
+    "reviews": 5817,
+    "ratingAvg": 4.6,
+    "downloads": 228494,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 174
+      },
+      {
+        "name": "2 star",
+        "count": 366
+      },
+      {
+        "name": "3 star",
+        "count": 600
+      },
+      {
+        "name": "4 star",
+        "count": 2544
+      },
+      {
+        "name": "5 star",
+        "count": 5190
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?shopping&sig=13",
+    "title": "StoryTime",
+    "companyName": "BrightDesk",
+    "id": 13,
+    "description": "StoryTime is a modern app by BrightDesk that helps users improve their experience in shopping.",
+    "size": 119,
+    "reviews": 23771,
+    "ratingAvg": 4.4,
+    "downloads": 798791,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 149
+      },
+      {
+        "name": "2 star",
+        "count": 128
+      },
+      {
+        "name": "3 star",
+        "count": 1440
+      },
+      {
+        "name": "4 star",
+        "count": 2508
+      },
+      {
+        "name": "5 star",
+        "count": 3805
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?technology&sig=14",
+    "title": "GardenGrow",
+    "companyName": "Visionary Apps",
+    "id": 14,
+    "description": "GardenGrow is a modern app by Visionary Apps that helps users improve their experience in technology.",
+    "size": 72,
+    "reviews": 21035,
+    "ratingAvg": 4.0,
+    "downloads": 270741,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 377
+      },
+      {
+        "name": "2 star",
+        "count": 214
+      },
+      {
+        "name": "3 star",
+        "count": 820
+      },
+      {
+        "name": "4 star",
+        "count": 2093
+      },
+      {
+        "name": "5 star",
+        "count": 9130
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?fitness&sig=15",
+    "title": "CodeLab",
+    "companyName": "Visionary Apps",
+    "id": 15,
+    "description": "CodeLab is a modern app by Visionary Apps that helps users improve their experience in fitness.",
+    "size": 35,
+    "reviews": 24205,
+    "ratingAvg": 4.1,
+    "downloads": 524195,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 68
+      },
+      {
+        "name": "2 star",
+        "count": 242
+      },
+      {
+        "name": "3 star",
+        "count": 460
+      },
+      {
+        "name": "4 star",
+        "count": 4176
+      },
+      {
+        "name": "5 star",
+        "count": 8012
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?art&sig=16",
+    "title": "HealthSync",
+    "companyName": "Visionary Apps",
+    "id": 16,
+    "description": "HealthSync is a modern app by Visionary Apps that helps users improve their experience in art.",
+    "size": 98,
+    "reviews": 24485,
+    "ratingAvg": 4.8,
+    "downloads": 201261,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 233
+      },
+      {
+        "name": "2 star",
+        "count": 459
+      },
+      {
+        "name": "3 star",
+        "count": 409
+      },
+      {
+        "name": "4 star",
+        "count": 5512
+      },
+      {
+        "name": "5 star",
+        "count": 8225
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?sports&sig=17",
+    "title": "MoodMap",
+    "companyName": "BodyLab",
+    "id": 17,
+    "description": "MoodMap is a modern app by BodyLab that helps users improve their experience in sports.",
+    "size": 121,
+    "reviews": 29404,
+    "ratingAvg": 4.7,
+    "downloads": 925036,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 324
+      },
+      {
+        "name": "2 star",
+        "count": 518
+      },
+      {
+        "name": "3 star",
+        "count": 630
+      },
+      {
+        "name": "4 star",
+        "count": 3031
+      },
+      {
+        "name": "5 star",
+        "count": 6436
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?art&sig=18",
+    "title": "ShopSmart",
+    "companyName": "NextWave Studios",
+    "id": 18,
+    "description": "ShopSmart is a modern app by NextWave Studios that helps users improve their experience in art.",
+    "size": 82,
+    "reviews": 15842,
+    "ratingAvg": 3.6,
+    "downloads": 381397,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 352
+      },
+      {
+        "name": "2 star",
+        "count": 381
+      },
+      {
+        "name": "3 star",
+        "count": 986
+      },
+      {
+        "name": "4 star",
+        "count": 5692
+      },
+      {
+        "name": "5 star",
+        "count": 5791
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?communication&sig=19",
+    "title": "DocuScan",
+    "companyName": "ZenWorks",
+    "id": 19,
+    "description": "DocuScan is a modern app by ZenWorks that helps users improve their experience in communication.",
+    "size": 39,
+    "reviews": 27323,
+    "ratingAvg": 3.8,
+    "downloads": 450430,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 189
+      },
+      {
+        "name": "2 star",
+        "count": 442
+      },
+      {
+        "name": "3 star",
+        "count": 998
+      },
+      {
+        "name": "4 star",
+        "count": 4877
+      },
+      {
+        "name": "5 star",
+        "count": 3794
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?technology&sig=20",
+    "title": "StudyPro",
+    "companyName": "Visionary Apps",
+    "id": 20,
+    "description": "StudyPro is a modern app by Visionary Apps that helps users improve their experience in technology.",
+    "size": 41,
+    "reviews": 6233,
+    "ratingAvg": 3.9,
+    "downloads": 477442,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 413
+      },
+      {
+        "name": "2 star",
+        "count": 594
+      },
+      {
+        "name": "3 star",
+        "count": 771
+      },
+      {
+        "name": "4 star",
+        "count": 2161
+      },
+      {
+        "name": "5 star",
+        "count": 5803
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?business&sig=21",
+    "title": "SoundWave",
+    "companyName": "SkyTech",
+    "id": 21,
+    "description": "SoundWave is a modern app by SkyTech that helps users improve their experience in business.",
+    "size": 119,
+    "reviews": 7845,
+    "ratingAvg": 5.0,
+    "downloads": 798521,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 112
+      },
+      {
+        "name": "2 star",
+        "count": 440
+      },
+      {
+        "name": "3 star",
+        "count": 1481
+      },
+      {
+        "name": "4 star",
+        "count": 1026
+      },
+      {
+        "name": "5 star",
+        "count": 5139
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?music&sig=22",
+    "title": "QuickCalc",
+    "companyName": "PixelCraft Ltd",
+    "id": 22,
+    "description": "QuickCalc is a modern app by PixelCraft Ltd that helps users improve their experience in music.",
+    "size": 120,
+    "reviews": 9818,
+    "ratingAvg": 4.9,
+    "downloads": 943252,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 193
+      },
+      {
+        "name": "2 star",
+        "count": 359
+      },
+      {
+        "name": "3 star",
+        "count": 326
+      },
+      {
+        "name": "4 star",
+        "count": 5867
+      },
+      {
+        "name": "5 star",
+        "count": 7783
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?fitness&sig=23",
+    "title": "StoryTime",
+    "companyName": "CodeMind",
+    "id": 23,
+    "description": "StoryTime is a modern app by CodeMind that helps users improve their experience in fitness.",
+    "size": 82,
+    "reviews": 13561,
+    "ratingAvg": 4.2,
+    "downloads": 368083,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 457
+      },
+      {
+        "name": "2 star",
+        "count": 107
+      },
+      {
+        "name": "3 star",
+        "count": 1216
+      },
+      {
+        "name": "4 star",
+        "count": 1003
+      },
+      {
+        "name": "5 star",
+        "count": 7824
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?gaming&sig=24",
+    "title": "MoodMap",
+    "companyName": "NextWave Studios",
+    "id": 24,
+    "description": "MoodMap is a modern app by NextWave Studios that helps users improve their experience in gaming.",
+    "size": 38,
+    "reviews": 8767,
+    "ratingAvg": 4.0,
+    "downloads": 612115,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 341
+      },
+      {
+        "name": "2 star",
+        "count": 294
+      },
+      {
+        "name": "3 star",
+        "count": 1396
+      },
+      {
+        "name": "4 star",
+        "count": 3838
+      },
+      {
+        "name": "5 star",
+        "count": 9462
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?music&sig=25",
+    "title": "DriveSafe",
+    "companyName": "NextWave Studios",
+    "id": 25,
+    "description": "DriveSafe is a modern app by NextWave Studios that helps users improve their experience in music.",
+    "size": 93,
+    "reviews": 20415,
+    "ratingAvg": 3.7,
+    "downloads": 985622,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 463
+      },
+      {
+        "name": "2 star",
+        "count": 579
+      },
+      {
+        "name": "3 star",
+        "count": 849
+      },
+      {
+        "name": "4 star",
+        "count": 2642
+      },
+      {
+        "name": "5 star",
+        "count": 9415
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?business&sig=26",
+    "title": "MoodMap",
+    "companyName": "Appify",
+    "id": 26,
+    "description": "MoodMap is a modern app by Appify that helps users improve their experience in business.",
+    "size": 77,
+    "reviews": 28603,
+    "ratingAvg": 4.5,
+    "downloads": 269793,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 162
+      },
+      {
+        "name": "2 star",
+        "count": 458
+      },
+      {
+        "name": "3 star",
+        "count": 1464
+      },
+      {
+        "name": "4 star",
+        "count": 3882
+      },
+      {
+        "name": "5 star",
+        "count": 3038
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?fitness&sig=27",
+    "title": "TaskFlow",
+    "companyName": "BrightDesk",
+    "id": 27,
+    "description": "TaskFlow is a modern app by BrightDesk that helps users improve their experience in fitness.",
+    "size": 123,
+    "reviews": 20193,
+    "ratingAvg": 4.3,
+    "downloads": 973967,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 306
+      },
+      {
+        "name": "2 star",
+        "count": 265
+      },
+      {
+        "name": "3 star",
+        "count": 1231
+      },
+      {
+        "name": "4 star",
+        "count": 2750
+      },
+      {
+        "name": "5 star",
+        "count": 11942
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?business&sig=28",
+    "title": "ShopSmart",
+    "companyName": "Visionary Apps",
+    "id": 28,
+    "description": "ShopSmart is a modern app by Visionary Apps that helps users improve their experience in business.",
+    "size": 30,
+    "reviews": 27129,
+    "ratingAvg": 5.0,
+    "downloads": 236347,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 381
+      },
+      {
+        "name": "2 star",
+        "count": 620
+      },
+      {
+        "name": "3 star",
+        "count": 703
+      },
+      {
+        "name": "4 star",
+        "count": 2863
+      },
+      {
+        "name": "5 star",
+        "count": 5819
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?sports&sig=29",
+    "title": "MindEase",
+    "companyName": "BodyLab",
+    "id": 29,
+    "description": "MindEase is a modern app by BodyLab that helps users improve their experience in sports.",
+    "size": 124,
+    "reviews": 6344,
+    "ratingAvg": 3.7,
+    "downloads": 263680,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 228
+      },
+      {
+        "name": "2 star",
+        "count": 137
+      },
+      {
+        "name": "3 star",
+        "count": 1088
+      },
+      {
+        "name": "4 star",
+        "count": 4909
+      },
+      {
+        "name": "5 star",
+        "count": 11858
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?productivity&sig=30",
+    "title": "FocusZen",
+    "companyName": "SkyTech",
+    "id": 30,
+    "description": "FocusZen is a modern app by SkyTech that helps users improve their experience in productivity.",
+    "size": 61,
+    "reviews": 16785,
+    "ratingAvg": 4.4,
+    "downloads": 309357,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 265
+      },
+      {
+        "name": "2 star",
+        "count": 543
+      },
+      {
+        "name": "3 star",
+        "count": 1081
+      },
+      {
+        "name": "4 star",
+        "count": 5913
+      },
+      {
+        "name": "5 star",
+        "count": 2441
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?gaming&sig=31",
+    "title": "HealthSync",
+    "companyName": "Visionary Apps",
+    "id": 31,
+    "description": "HealthSync is a modern app by Visionary Apps that helps users improve their experience in gaming.",
+    "size": 83,
+    "reviews": 4963,
+    "ratingAvg": 3.8,
+    "downloads": 780371,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 159
+      },
+      {
+        "name": "2 star",
+        "count": 767
+      },
+      {
+        "name": "3 star",
+        "count": 334
+      },
+      {
+        "name": "4 star",
+        "count": 4835
+      },
+      {
+        "name": "5 star",
+        "count": 4118
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=32",
+    "title": "ShopSmart",
+    "companyName": "SkyTech",
+    "id": 32,
+    "description": "ShopSmart is a modern app by SkyTech that helps users improve their experience in travel.",
+    "size": 39,
+    "reviews": 13451,
+    "ratingAvg": 4.5,
+    "downloads": 416221,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 319
+      },
+      {
+        "name": "2 star",
+        "count": 112
+      },
+      {
+        "name": "3 star",
+        "count": 876
+      },
+      {
+        "name": "4 star",
+        "count": 2982
+      },
+      {
+        "name": "5 star",
+        "count": 3755
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?business&sig=33",
+    "title": "DailyNews",
+    "companyName": "BodyLab",
+    "id": 33,
+    "description": "DailyNews is a modern app by BodyLab that helps users improve their experience in business.",
+    "size": 130,
+    "reviews": 15596,
+    "ratingAvg": 3.9,
+    "downloads": 694571,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 285
+      },
+      {
+        "name": "2 star",
+        "count": 305
+      },
+      {
+        "name": "3 star",
+        "count": 659
+      },
+      {
+        "name": "4 star",
+        "count": 1370
+      },
+      {
+        "name": "5 star",
+        "count": 7755
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?productivity&sig=34",
+    "title": "StudyPro",
+    "companyName": "BrightDesk",
+    "id": 34,
+    "description": "StudyPro is a modern app by BrightDesk that helps users improve their experience in productivity.",
+    "size": 129,
+    "reviews": 26803,
+    "ratingAvg": 4.3,
+    "downloads": 886539,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 136
+      },
+      {
+        "name": "2 star",
+        "count": 576
+      },
+      {
+        "name": "3 star",
+        "count": 825
+      },
+      {
+        "name": "4 star",
+        "count": 5210
+      },
+      {
+        "name": "5 star",
+        "count": 9339
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?business&sig=35",
+    "title": "ShopSmart",
+    "companyName": "BodyLab",
+    "id": 35,
+    "description": "ShopSmart is a modern app by BodyLab that helps users improve their experience in business.",
+    "size": 82,
+    "reviews": 16071,
+    "ratingAvg": 5.0,
+    "downloads": 602821,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 222
+      },
+      {
+        "name": "2 star",
+        "count": 134
+      },
+      {
+        "name": "3 star",
+        "count": 1368
+      },
+      {
+        "name": "4 star",
+        "count": 5094
+      },
+      {
+        "name": "5 star",
+        "count": 2684
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?gaming&sig=36",
+    "title": "Weatherly",
+    "companyName": "BrightDesk",
+    "id": 36,
+    "description": "Weatherly is a modern app by BrightDesk that helps users improve their experience in gaming.",
+    "size": 34,
+    "reviews": 16528,
+    "ratingAvg": 4.1,
+    "downloads": 811036,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 242
+      },
+      {
+        "name": "2 star",
+        "count": 373
+      },
+      {
+        "name": "3 star",
+        "count": 793
+      },
+      {
+        "name": "4 star",
+        "count": 4699
+      },
+      {
+        "name": "5 star",
+        "count": 2609
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?business&sig=37",
+    "title": "Weatherly",
+    "companyName": "NextWave Studios",
+    "id": 37,
+    "description": "Weatherly is a modern app by NextWave Studios that helps users improve their experience in business.",
+    "size": 130,
+    "reviews": 12164,
+    "ratingAvg": 4.1,
+    "downloads": 413894,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 284
+      },
+      {
+        "name": "2 star",
+        "count": 583
+      },
+      {
+        "name": "3 star",
+        "count": 853
+      },
+      {
+        "name": "4 star",
+        "count": 2986
+      },
+      {
+        "name": "5 star",
+        "count": 2762
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=38",
+    "title": "LangLearn",
+    "companyName": "Appify",
+    "id": 38,
+    "description": "LangLearn is a modern app by Appify that helps users improve their experience in travel.",
+    "size": 70,
+    "reviews": 6716,
+    "ratingAvg": 3.8,
+    "downloads": 856840,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 169
+      },
+      {
+        "name": "2 star",
+        "count": 289
+      },
+      {
+        "name": "3 star",
+        "count": 594
+      },
+      {
+        "name": "4 star",
+        "count": 1729
+      },
+      {
+        "name": "5 star",
+        "count": 5923
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?shopping&sig=39",
+    "title": "TripMate",
+    "companyName": "CodeMind",
+    "id": 39,
+    "description": "TripMate is a modern app by CodeMind that helps users improve their experience in shopping.",
+    "size": 87,
+    "reviews": 17265,
+    "ratingAvg": 3.9,
+    "downloads": 463074,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 463
+      },
+      {
+        "name": "2 star",
+        "count": 561
+      },
+      {
+        "name": "3 star",
+        "count": 1028
+      },
+      {
+        "name": "4 star",
+        "count": 4411
+      },
+      {
+        "name": "5 star",
+        "count": 8395
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?gaming&sig=40",
+    "title": "CryptoTrack",
+    "companyName": "SoftNova",
+    "id": 40,
+    "description": "CryptoTrack is a modern app by SoftNova that helps users improve their experience in gaming.",
+    "size": 79,
+    "reviews": 2251,
+    "ratingAvg": 4.0,
+    "downloads": 636139,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 88
+      },
+      {
+        "name": "2 star",
+        "count": 645
+      },
+      {
+        "name": "3 star",
+        "count": 496
+      },
+      {
+        "name": "4 star",
+        "count": 2198
+      },
+      {
+        "name": "5 star",
+        "count": 7039
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?finance&sig=41",
+    "title": "ChatLink",
+    "companyName": "NextWave Studios",
+    "id": 41,
+    "description": "ChatLink is a modern app by NextWave Studios that helps users improve their experience in finance.",
+    "size": 96,
+    "reviews": 26684,
+    "ratingAvg": 5.0,
+    "downloads": 910877,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 155
+      },
+      {
+        "name": "2 star",
+        "count": 113
+      },
+      {
+        "name": "3 star",
+        "count": 634
+      },
+      {
+        "name": "4 star",
+        "count": 4343
+      },
+      {
+        "name": "5 star",
+        "count": 9166
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?music&sig=42",
+    "title": "PhotoMaster",
+    "companyName": "CodeMind",
+    "id": 42,
+    "description": "PhotoMaster is a modern app by CodeMind that helps users improve their experience in music.",
+    "size": 92,
+    "reviews": 10958,
+    "ratingAvg": 3.6,
+    "downloads": 559093,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 202
+      },
+      {
+        "name": "2 star",
+        "count": 525
+      },
+      {
+        "name": "3 star",
+        "count": 1085
+      },
+      {
+        "name": "4 star",
+        "count": 1149
+      },
+      {
+        "name": "5 star",
+        "count": 6548
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=43",
+    "title": "VisionAR",
+    "companyName": "ZenWorks",
+    "id": 43,
+    "description": "VisionAR is a modern app by ZenWorks that helps users improve their experience in travel.",
+    "size": 38,
+    "reviews": 6963,
+    "ratingAvg": 4.8,
+    "downloads": 969248,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 497
+      },
+      {
+        "name": "2 star",
+        "count": 623
+      },
+      {
+        "name": "3 star",
+        "count": 1496
+      },
+      {
+        "name": "4 star",
+        "count": 2548
+      },
+      {
+        "name": "5 star",
+        "count": 8955
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?food&sig=44",
+    "title": "FitJourney",
+    "companyName": "NextWave Studios",
+    "id": 44,
+    "description": "FitJourney is a modern app by NextWave Studios that helps users improve their experience in food.",
+    "size": 83,
+    "reviews": 4460,
+    "ratingAvg": 4.4,
+    "downloads": 840957,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 308
+      },
+      {
+        "name": "2 star",
+        "count": 265
+      },
+      {
+        "name": "3 star",
+        "count": 631
+      },
+      {
+        "name": "4 star",
+        "count": 2851
+      },
+      {
+        "name": "5 star",
+        "count": 7389
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?productivity&sig=45",
+    "title": "GameZone",
+    "companyName": "SkyTech",
+    "id": 45,
+    "description": "GameZone is a modern app by SkyTech that helps users improve their experience in productivity.",
+    "size": 92,
+    "reviews": 2173,
+    "ratingAvg": 4.3,
+    "downloads": 155622,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 274
+      },
+      {
+        "name": "2 star",
+        "count": 739
+      },
+      {
+        "name": "3 star",
+        "count": 1453
+      },
+      {
+        "name": "4 star",
+        "count": 3300
+      },
+      {
+        "name": "5 star",
+        "count": 5470
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?technology&sig=46",
+    "title": "GameZone",
+    "companyName": "SoftNova",
+    "id": 46,
+    "description": "GameZone is a modern app by SoftNova that helps users improve their experience in technology.",
+    "size": 103,
+    "reviews": 6215,
+    "ratingAvg": 4.7,
+    "downloads": 594201,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 355
+      },
+      {
+        "name": "2 star",
+        "count": 297
+      },
+      {
+        "name": "3 star",
+        "count": 1453
+      },
+      {
+        "name": "4 star",
+        "count": 4918
+      },
+      {
+        "name": "5 star",
+        "count": 8014
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?art&sig=47",
+    "title": "ShopSmart",
+    "companyName": "BodyLab",
+    "id": 47,
+    "description": "ShopSmart is a modern app by BodyLab that helps users improve their experience in art.",
+    "size": 45,
+    "reviews": 5212,
+    "ratingAvg": 5.0,
+    "downloads": 119132,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 429
+      },
+      {
+        "name": "2 star",
+        "count": 671
+      },
+      {
+        "name": "3 star",
+        "count": 1341
+      },
+      {
+        "name": "4 star",
+        "count": 1797
+      },
+      {
+        "name": "5 star",
+        "count": 3527
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=48",
+    "title": "StudyPro",
+    "companyName": "ZenWorks",
+    "id": 48,
+    "description": "StudyPro is a modern app by ZenWorks that helps users improve their experience in travel.",
+    "size": 43,
+    "reviews": 1829,
+    "ratingAvg": 3.8,
+    "downloads": 769515,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 282
+      },
+      {
+        "name": "2 star",
+        "count": 347
+      },
+      {
+        "name": "3 star",
+        "count": 1320
+      },
+      {
+        "name": "4 star",
+        "count": 1995
+      },
+      {
+        "name": "5 star",
+        "count": 11058
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?education&sig=49",
+    "title": "StoryTime",
+    "companyName": "ZenWorks",
+    "id": 49,
+    "description": "StoryTime is a modern app by ZenWorks that helps users improve their experience in education.",
+    "size": 83,
+    "reviews": 25508,
+    "ratingAvg": 4.1,
+    "downloads": 223557,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 336
+      },
+      {
+        "name": "2 star",
+        "count": 246
+      },
+      {
+        "name": "3 star",
+        "count": 418
+      },
+      {
+        "name": "4 star",
+        "count": 3483
+      },
+      {
+        "name": "5 star",
+        "count": 5137
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?education&sig=50",
+    "title": "MealPlan",
+    "companyName": "Visionary Apps",
+    "id": 50,
+    "description": "MealPlan is a modern app by Visionary Apps that helps users improve their experience in education.",
+    "size": 133,
+    "reviews": 22472,
+    "ratingAvg": 4.2,
+    "downloads": 434405,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 57
+      },
+      {
+        "name": "2 star",
+        "count": 298
+      },
+      {
+        "name": "3 star",
+        "count": 1368
+      },
+      {
+        "name": "4 star",
+        "count": 4568
+      },
+      {
+        "name": "5 star",
+        "count": 2917
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?technology&sig=51",
+    "title": "BudgetBuddy",
+    "companyName": "BrightDesk",
+    "id": 51,
+    "description": "BudgetBuddy is a modern app by BrightDesk that helps users improve their experience in technology.",
+    "size": 52,
+    "reviews": 3335,
+    "ratingAvg": 4.6,
+    "downloads": 689286,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 173
+      },
+      {
+        "name": "2 star",
+        "count": 234
+      },
+      {
+        "name": "3 star",
+        "count": 1139
+      },
+      {
+        "name": "4 star",
+        "count": 2397
+      },
+      {
+        "name": "5 star",
+        "count": 5727
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?sports&sig=52",
+    "title": "DailyNews",
+    "companyName": "Appify",
+    "id": 52,
+    "description": "DailyNews is a modern app by Appify that helps users improve their experience in sports.",
+    "size": 96,
+    "reviews": 23618,
+    "ratingAvg": 4.5,
+    "downloads": 933813,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 329
+      },
+      {
+        "name": "2 star",
+        "count": 213
+      },
+      {
+        "name": "3 star",
+        "count": 508
+      },
+      {
+        "name": "4 star",
+        "count": 5002
+      },
+      {
+        "name": "5 star",
+        "count": 5734
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?art&sig=53",
+    "title": "PhotoMaster",
+    "companyName": "NextWave Studios",
+    "id": 53,
+    "description": "PhotoMaster is a modern app by NextWave Studios that helps users improve their experience in art.",
+    "size": 68,
+    "reviews": 5573,
+    "ratingAvg": 3.6,
+    "downloads": 859776,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 63
+      },
+      {
+        "name": "2 star",
+        "count": 159
+      },
+      {
+        "name": "3 star",
+        "count": 987
+      },
+      {
+        "name": "4 star",
+        "count": 2790
+      },
+      {
+        "name": "5 star",
+        "count": 8578
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?sports&sig=54",
+    "title": "StudyPro",
+    "companyName": "ZenWorks",
+    "id": 54,
+    "description": "StudyPro is a modern app by ZenWorks that helps users improve their experience in sports.",
+    "size": 73,
+    "reviews": 14791,
+    "ratingAvg": 4.8,
+    "downloads": 330781,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 56
+      },
+      {
+        "name": "2 star",
+        "count": 391
+      },
+      {
+        "name": "3 star",
+        "count": 365
+      },
+      {
+        "name": "4 star",
+        "count": 4403
+      },
+      {
+        "name": "5 star",
+        "count": 9724
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=55",
+    "title": "VisionAR",
+    "companyName": "BodyLab",
+    "id": 55,
+    "description": "VisionAR is a modern app by BodyLab that helps users improve their experience in travel.",
+    "size": 41,
+    "reviews": 16816,
+    "ratingAvg": 3.9,
+    "downloads": 980988,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 241
+      },
+      {
+        "name": "2 star",
+        "count": 224
+      },
+      {
+        "name": "3 star",
+        "count": 1172
+      },
+      {
+        "name": "4 star",
+        "count": 2658
+      },
+      {
+        "name": "5 star",
+        "count": 3291
+      }
+    ]
+  }
+]

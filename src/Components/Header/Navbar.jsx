@@ -1,14 +1,17 @@
 import React from 'react';
 import { Link } from 'react-router';
+import MyLogo from '../../assets/logo-1.png'
+import github from '../../assets/github-logo.png'
+import HomeImg from '../../assets/Home.png'
 
 const Navbar = () => {
   const links = <>
-  <Link><li>Home</li></Link>
+  <Link to='/'><li> Home</li></Link>
   <Link><li>Apps</li></Link>
   <Link><li>Installation</li></Link>
   </>
     return (
-        <div className="navbar bg-base-100 shadow-sm">
+        <div className="navbar bg-base-100 w-[1140px] mx-auto">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -20,15 +23,16 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl">daisyUI</a>
+    <img className='w-[35px]' src={MyLogo} alt="" />
+    <a className="btn btn-ghost text-xl"><span className='text-[#0BDF74]'>Your</span><span className='text-[#903DE8]'>Apps</span><span className='text-[#FDBA21]'>Zone</span></a>
   </div>
   <div className="navbar-center hidden lg:flex">
-    <ul className="menu menu-horizontal px-1">
+    <ul className="menu menu-horizontal px-1 font-bold gap-8">
       {links}
     </ul>
   </div>
-  <div className="navbar-end">
-    <a className="btn">Button</a>
+  <div className="lg:navbar-end">
+    <a href='https://github.com/rokibhasan84/' className="btn bg-gradient-to-r from-[#4e0fe0] to-[#955de4] text-white"><img src={github} alt="" />Contribute</a>
   </div>
 </div>
     );

@@ -1,10 +1,14 @@
 import React from 'react';
+import Bannar from '../../Components/Bannar/Bannar';
+import States from '../../Components/States/States';
 
 const Home = () => {
     return (
-        <div>
-            <h1>This is the Home Page</h1>
-        </div>
+        <>
+        <Bannar></Bannar>
+        <States></States>
+        
+        </>
     );
 };
 

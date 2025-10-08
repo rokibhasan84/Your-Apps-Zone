@@ -1,0 +1,266 @@
+[
+  {
+    "image": "https://source.unsplash.com/random/400x400/?gaming&sig=1",
+    "title": "NoteEase",
+    "companyName": "BrightDesk",
+    "id": 1,
+    "description": "NoteEase is a modern app by BrightDesk that helps users improve their experience in gaming.",
+    "size": 33,
+    "reviews": 19552,
+    "ratingAvg": 4.2,
+    "downloads": 940932,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 472
+      },
+      {
+        "name": "2 star",
+        "count": 622
+      },
+      {
+        "name": "3 star",
+        "count": 646
+      },
+      {
+        "name": "4 star",
+        "count": 3493
+      },
+      {
+        "name": "5 star",
+        "count": 5240
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?shopping&sig=2",
+    "title": "DriveSafe",
+    "companyName": "NextWave Studios",
+    "id": 2,
+    "description": "DriveSafe is a modern app by NextWave Studios that helps users improve their experience in shopping.",
+    "size": 138,
+    "reviews": 26763,
+    "ratingAvg": 4.9,
+    "downloads": 178486,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 259
+      },
+      {
+        "name": "2 star",
+        "count": 227
+      },
+      {
+        "name": "3 star",
+        "count": 710
+      },
+      {
+        "name": "4 star",
+        "count": 4042
+      },
+      {
+        "name": "5 star",
+        "count": 4454
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?productivity&sig=3",
+    "title": "BudgetBuddy",
+    "companyName": "SoftNova",
+    "id": 3,
+    "description": "BudgetBuddy is a modern app by SoftNova that helps users improve their experience in productivity.",
+    "size": 60,
+    "reviews": 20126,
+    "ratingAvg": 4.2,
+    "downloads": 513448,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 170
+      },
+      {
+        "name": "2 star",
+        "count": 762
+      },
+      {
+        "name": "3 star",
+        "count": 372
+      },
+      {
+        "name": "4 star",
+        "count": 2838
+      },
+      {
+        "name": "5 star",
+        "count": 9926
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?fitness&sig=4",
+    "title": "CryptoTrack",
+    "companyName": "NextWave Studios",
+    "id": 4,
+    "description": "CryptoTrack is a modern app by NextWave Studios that helps users improve their experience in fitness.",
+    "size": 52,
+    "reviews": 13052,
+    "ratingAvg": 4.2,
+    "downloads": 657422,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 397
+      },
+      {
+        "name": "2 star",
+        "count": 309
+      },
+      {
+        "name": "3 star",
+        "count": 1117
+      },
+      {
+        "name": "4 star",
+        "count": 3022
+      },
+      {
+        "name": "5 star",
+        "count": 2566
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?travel&sig=5",
+    "title": "CryptoTrack",
+    "companyName": "BodyLab",
+    "id": 5,
+    "description": "CryptoTrack is a modern app by BodyLab that helps users improve their experience in travel.",
+    "size": 129,
+    "reviews": 16968,
+    "ratingAvg": 4.3,
+    "downloads": 491660,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 408
+      },
+      {
+        "name": "2 star",
+        "count": 701
+      },
+      {
+        "name": "3 star",
+        "count": 448
+      },
+      {
+        "name": "4 star",
+        "count": 4813
+      },
+      {
+        "name": "5 star",
+        "count": 9946
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?education&sig=6",
+    "title": "VisionAR",
+    "companyName": "NextWave Studios",
+    "id": 6,
+    "description": "VisionAR is a modern app by NextWave Studios that helps users improve their experience in education.",
+    "size": 101,
+    "reviews": 3722,
+    "ratingAvg": 4.4,
+    "downloads": 439562,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 283
+      },
+      {
+        "name": "2 star",
+        "count": 436
+      },
+      {
+        "name": "3 star",
+        "count": 441
+      },
+      {
+        "name": "4 star",
+        "count": 4270
+      },
+      {
+        "name": "5 star",
+        "count": 8273
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?food&sig=7",
+    "title": "FitJourney",
+    "companyName": "NextWave Studios",
+    "id": 7,
+    "description": "FitJourney is a modern app by NextWave Studios that helps users improve their experience in food.",
+    "size": 54,
+    "reviews": 20912,
+    "ratingAvg": 3.7,
+    "downloads": 979914,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 375
+      },
+      {
+        "name": "2 star",
+        "count": 316
+      },
+      {
+        "name": "3 star",
+        "count": 506
+      },
+      {
+        "name": "4 star",
+        "count": 1974
+      },
+      {
+        "name": "5 star",
+        "count": 4904
+      }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/random/400x400/?sports&sig=8",
+    "title": "TripMate",
+    "companyName": "PixelCraft Ltd",
+    "id": 8,
+    "description": "TripMate is a modern app by PixelCraft Ltd that helps users improve their experience in sports.",
+    "size": 96,
+    "reviews": 20182,
+    "ratingAvg": 4.3,
+    "downloads": 709328,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 243
+      },
+      {
+        "name": "2 star",
+        "count": 770
+      },
+      {
+        "name": "3 star",
+        "count": 743
+      },
+      {
+        "name": "4 star",
+        "count": 2452
+      },
+      {
+        "name": "5 star",
+        "count": 2411
+      }
+    ]
+  }
+]
