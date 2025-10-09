@@ -1,9 +1,10 @@
 import React from 'react';
+import errorImg from '../../assets/error-404.png'
 
 const ErrorPage = () => {
     return (
         <div>
-            <h1>Page Not Found</h1>
+            <img src={errorImg} alt="Error 404" />
         </div>
     );
 };

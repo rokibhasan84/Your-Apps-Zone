@@ -3,9 +3,9 @@ import DownloadIcon from '../../assets/icon-downloads.png'
 
 const States = () => {
     return (
-        <div className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] py-10'>
+        <div className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] py-8'>
             <div className='text-center text-3xl text-white font-bold'><h1>Trusted by Millions, Built for You</h1></div>
-            <div className='max-w-[1140px] mx-auto text-center flex flex-col md:flex-row justify-around my-10'>
+            <div className='max-w-[1140px] mx-auto text-center flex flex-col md:flex-row justify-around my-6'>
                 <div className='text-white'>
                     <p>Total Downloads</p>
                     <div className='flex items-center justify-center my-2'><h1 className='text-4xl font-bold text-[#0BDF74]'>4.8M+</h1>

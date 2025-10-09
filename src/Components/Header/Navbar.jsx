@@ -11,7 +11,7 @@ const Navbar = () => {
   <Link><li>Installation</li></Link>
   </>
     return (
-        <div className="navbar bg-base-100 w-[1140px] mx-auto">
+        <div className="navbar bg-base-100 max-w-[1140px] mx-auto">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -19,20 +19,20 @@ const Navbar = () => {
       </div>
       <ul
         tabIndex={0}
-        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-35 p-2 shadow">
         {links}
       </ul>
     </div>
-    <img className='w-[35px]' src={MyLogo} alt="" />
-    <a className="btn btn-ghost text-xl"><span className='text-[#0BDF74]'>Your</span><span className='text-[#903DE8]'>Apps</span><span className='text-[#FDBA21]'>Zone</span></a>
+    <img className='w-[25px] md:w-[35px] ' src={MyLogo} alt="" />
+    <a className="btn btn-ghost text-md md:text-xl"><span className='text-[#0BDF74]'>Your</span><span className='text-[#903DE8]'>Apps</span><span className='text-[#FDBA21]'>Zone</span></a>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1 font-bold gap-8">
       {links}
     </ul>
   </div>
-  <div className="lg:navbar-end">
-    <a href='https://github.com/rokibhasan84/' className="btn bg-gradient-to-r from-[#4e0fe0] to-[#955de4] text-white"><img src={github} alt="" />Contribute</a>
+  <div className="navbar-end">
+    <a href='https://github.com/rokibhasan84/' className="btn bg-gradient-to-r from-[#4e0fe0] to-[#955de4] text-white "><img src={github} alt="" />Contribute</a>
   </div>
 </div>
     );

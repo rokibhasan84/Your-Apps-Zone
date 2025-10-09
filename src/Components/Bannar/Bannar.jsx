@@ -17,7 +17,7 @@ const Bannar = () => {
                    <Link><a className='btn font-bold gap-2 p-6 mr-4'><img src={Playstore} alt="" /> Google Play</a></Link>
                   <Link><a className='btn font-bold gap-2 p-6 '><img src={AppStore} alt="" /> App Store</a></Link>
           </div>
-              <img className='w-105 mx-auto' src={HeroImg} alt="" />
+              <img className='w-125 mx-auto' src={HeroImg} alt="" />
           </div>
         </div>
         </>
