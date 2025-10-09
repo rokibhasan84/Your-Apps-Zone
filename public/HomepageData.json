@@ -1,6 +1,6 @@
 [
   {
-    // "image": "../src/assets/NoteEase.png",
+    
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "NoteEase",
     "companyName": "BrightDesk",
@@ -34,7 +34,7 @@
     ]
   },
   {
-    // "image": "../src/assets/DriveSafe.jfif",
+   
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "DriveSafe",
     "companyName": "NextWave Studios",
@@ -68,7 +68,7 @@
     ]
   },
   {
-    // "image": "../src/assets/BudgetBuddy.png",
+   
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "BudgetBuddy",
     "companyName": "SoftNova",
@@ -102,7 +102,7 @@
     ]
   },
   {
-    // "image": "../src/assets/CryptoTrack.jfif",
+  
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "CryptoTrack",
     "companyName": "NextWave Studios",
@@ -136,7 +136,7 @@
     ]
   },
   {
-    // "image": "../src/assets/CryptoTrack-01.png",
+    
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "CryptoTrack",
     "companyName": "BodyLab",
@@ -170,7 +170,7 @@
     ]
   },
   {
-    // "image": "../src/assets/VisionAR.webp",
+  
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "VisionAR",
     "companyName": "NextWave Studios",
@@ -204,7 +204,7 @@
     ]
   },
   {
-    // "image": "../src/assets/FitJourney.png",
+    
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "FitJourney",
     "companyName": "NextWave Studios",
@@ -238,7 +238,6 @@
     ]
   },
   {
-    // "image": "../src/assets/TripMate.webp",
     "image": "https://picsum.photos/seed/app7/400/400",
     "title": "TripMate",
     "companyName": "PixelCraft Ltd",
