@@ -11,7 +11,7 @@ const Bannar = () => {
         
          <div className='bg-gray-100 '>
             <div className='max-w-[1140px] mx-auto text-center flex flex-col'>
-            <h1 className='pt-15 text-4xl font-bold '>We build <br /><span className='text-[#903DE8]'>Productive</span> Apps</h1>
+            <h1 className='pt-15 text-4xl font-bold '>We build <br /><span className='text-[#7708ed]'>Productive</span> Apps</h1>
                <p className='text-[#627382] mt-4' >At <strong>Your Apps Zone</strong> we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br /> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
                 <div className='my-5'>
                    <Link><a className='btn font-bold gap-2 p-6 mr-4'><img src={Playstore} alt="" /> Google Play</a></Link>
