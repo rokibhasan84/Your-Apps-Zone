@@ -1,6 +1,7 @@
 [
   {
-    "image": "../src/assets/NoteEase.png",
+    // "image": "../src/assets/NoteEase.png",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "NoteEase",
     "companyName": "BrightDesk",
     "id": 1,
@@ -33,7 +34,8 @@
     ]
   },
   {
-    "image": "../src/assets/DriveSafe.jfif",
+    // "image": "../src/assets/DriveSafe.jfif",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "DriveSafe",
     "companyName": "NextWave Studios",
     "id": 2,
@@ -66,7 +68,8 @@
     ]
   },
   {
-    "image": "../src/assets/BudgetBuddy.png",
+    // "image": "../src/assets/BudgetBuddy.png",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "BudgetBuddy",
     "companyName": "SoftNova",
     "id": 3,
@@ -99,7 +102,8 @@
     ]
   },
   {
-    "image": "../src/assets/CryptoTrack.jfif",
+    // "image": "../src/assets/CryptoTrack.jfif",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "CryptoTrack",
     "companyName": "NextWave Studios",
     "id": 4,
@@ -132,7 +136,8 @@
     ]
   },
   {
-    "image": "../src/assets/CryptoTrack-01.png",
+    // "image": "../src/assets/CryptoTrack-01.png",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "CryptoTrack",
     "companyName": "BodyLab",
     "id": 5,
@@ -165,7 +170,8 @@
     ]
   },
   {
-    "image": "../src/assets/VisionAR.webp",
+    // "image": "../src/assets/VisionAR.webp",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "VisionAR",
     "companyName": "NextWave Studios",
     "id": 6,
@@ -198,7 +204,8 @@
     ]
   },
   {
-    "image": "../src/assets/FitJourney.png",
+    // "image": "../src/assets/FitJourney.png",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "FitJourney",
     "companyName": "NextWave Studios",
     "id": 7,
@@ -231,7 +238,8 @@
     ]
   },
   {
-    "image": "../src/assets/TripMate.webp",
+    // "image": "../src/assets/TripMate.webp",
+    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "TripMate",
     "companyName": "PixelCraft Ltd",
     "id": 8,
