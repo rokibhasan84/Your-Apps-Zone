@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { Link, Links } from 'react-router';
 import MyLogo from '../../assets/logo-1.png'
 import github from '../../assets/github-logo.png'
 import HomeImg from '../../assets/Home.png'
@@ -7,8 +7,8 @@ import HomeImg from '../../assets/Home.png'
 const Navbar = () => {
   const links = <>
   <Link to='/'><li> Home</li></Link>
-  <Link><li>Apps</li></Link>
-  <Link><li>Installation</li></Link>
+  <Link to='/apps'><li>Apps</li></Link>
+  <Link to='/installation'><li>Installation</li></Link>
   </>
     return (
         <div className="navbar bg-base-100 max-w-[1140px] mx-auto">
@@ -23,8 +23,12 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <img className='w-[25px] md:w-[35px] ' src={MyLogo} alt="" />
-    <a className="btn btn-ghost text-md md:text-xl"><span className='text-[#0BDF74]'>Your</span><span className='text-[#903DE8]'>Apps</span><span className='text-[#FDBA21]'>Zone</span></a>
+    <Link to='/'>
+      <img className='w-[25px] md:w-[35px] ' src={MyLogo} alt="" />
+    </Link>
+    <Link to='/'>
+    <span className="text-md md:text-xl ml-2"><span className='text-[#0BDF74]'>Your </span><span className='text-[#903DE8]'>Apps </span><span className='text-[#FDBA21]'>Zone</span></span>
+    </Link>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1 font-bold gap-8">

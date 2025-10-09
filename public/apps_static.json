@@ -1,0 +1,1817 @@
+[
+  {
+    "image": "https://picsum.photos/seed/app1/400/400",
+    "title": "FitJourney",
+    "companyName": "Appify",
+    "id": 1,
+    "description": "FitJourney is a modern app by Appify that helps users improve their experience in fitness.",
+    "size": 135,
+    "reviews": 9949,
+    "ratingAvg": 4.8,
+    "downloads": 801502,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 221
+      },
+      {
+        "name": "2 star",
+        "count": 733
+      },
+      {
+        "name": "3 star",
+        "count": 473
+      },
+      {
+        "name": "4 star",
+        "count": 5352
+      },
+      {
+        "name": "5 star",
+        "count": 2945
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app2/400/400",
+    "title": "VisionAR",
+    "companyName": "SoftNova",
+    "id": 2,
+    "description": "VisionAR is a modern app by SoftNova that helps users improve their experience in education.",
+    "size": 46,
+    "reviews": 27038,
+    "ratingAvg": 4.9,
+    "downloads": 763975,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 112
+      },
+      {
+        "name": "2 star",
+        "count": 110
+      },
+      {
+        "name": "3 star",
+        "count": 1483
+      },
+      {
+        "name": "4 star",
+        "count": 2202
+      },
+      {
+        "name": "5 star",
+        "count": 8959
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app3/400/400",
+    "title": "TaskFlow",
+    "companyName": "BrightDesk",
+    "id": 3,
+    "description": "TaskFlow is a modern app by BrightDesk that helps users improve their experience in technology.",
+    "size": 94,
+    "reviews": 18447,
+    "ratingAvg": 4.4,
+    "downloads": 389360,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 82
+      },
+      {
+        "name": "2 star",
+        "count": 688
+      },
+      {
+        "name": "3 star",
+        "count": 502
+      },
+      {
+        "name": "4 star",
+        "count": 3158
+      },
+      {
+        "name": "5 star",
+        "count": 8469
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app4/400/400",
+    "title": "LangLearn",
+    "companyName": "SoftNova",
+    "id": 4,
+    "description": "LangLearn is a modern app by SoftNova that helps users improve their experience in music.",
+    "size": 46,
+    "reviews": 17403,
+    "ratingAvg": 4.7,
+    "downloads": 402716,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 348
+      },
+      {
+        "name": "2 star",
+        "count": 608
+      },
+      {
+        "name": "3 star",
+        "count": 455
+      },
+      {
+        "name": "4 star",
+        "count": 2748
+      },
+      {
+        "name": "5 star",
+        "count": 6852
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app5/400/400",
+    "title": "Weatherly",
+    "companyName": "Appify",
+    "id": 5,
+    "description": "Weatherly is a modern app by Appify that helps users improve their experience in technology.",
+    "size": 107,
+    "reviews": 9135,
+    "ratingAvg": 3.6,
+    "downloads": 600687,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 254
+      },
+      {
+        "name": "2 star",
+        "count": 201
+      },
+      {
+        "name": "3 star",
+        "count": 332
+      },
+      {
+        "name": "4 star",
+        "count": 2953
+      },
+      {
+        "name": "5 star",
+        "count": 10225
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app6/400/400",
+    "title": "QuickCalc",
+    "companyName": "NextWave Studios",
+    "id": 6,
+    "description": "QuickCalc is a modern app by NextWave Studios that helps users improve their experience in finance.",
+    "size": 118,
+    "reviews": 18801,
+    "ratingAvg": 3.9,
+    "downloads": 157378,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 210
+      },
+      {
+        "name": "2 star",
+        "count": 401
+      },
+      {
+        "name": "3 star",
+        "count": 1110
+      },
+      {
+        "name": "4 star",
+        "count": 1599
+      },
+      {
+        "name": "5 star",
+        "count": 2129
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app7/400/400",
+    "title": "PhotoMaster",
+    "companyName": "ZenWorks",
+    "id": 7,
+    "description": "PhotoMaster is a modern app by ZenWorks that helps users improve their experience in music.",
+    "size": 93,
+    "reviews": 15831,
+    "ratingAvg": 3.8,
+    "downloads": 747138,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 496
+      },
+      {
+        "name": "2 star",
+        "count": 290
+      },
+      {
+        "name": "3 star",
+        "count": 1177
+      },
+      {
+        "name": "4 star",
+        "count": 4379
+      },
+      {
+        "name": "5 star",
+        "count": 9108
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app8/400/400",
+    "title": "SoundWave",
+    "companyName": "BodyLab",
+    "id": 8,
+    "description": "SoundWave is a modern app by BodyLab that helps users improve their experience in fitness.",
+    "size": 30,
+    "reviews": 20211,
+    "ratingAvg": 4.0,
+    "downloads": 765208,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 79
+      },
+      {
+        "name": "2 star",
+        "count": 153
+      },
+      {
+        "name": "3 star",
+        "count": 926
+      },
+      {
+        "name": "4 star",
+        "count": 5553
+      },
+      {
+        "name": "5 star",
+        "count": 7501
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app9/400/400",
+    "title": "PetCare",
+    "companyName": "BodyLab",
+    "id": 9,
+    "description": "PetCare is a modern app by BodyLab that helps users improve their experience in health.",
+    "size": 126,
+    "reviews": 29677,
+    "ratingAvg": 4.8,
+    "downloads": 192180,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 152
+      },
+      {
+        "name": "2 star",
+        "count": 608
+      },
+      {
+        "name": "3 star",
+        "count": 1017
+      },
+      {
+        "name": "4 star",
+        "count": 1553
+      },
+      {
+        "name": "5 star",
+        "count": 4994
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app10/400/400",
+    "title": "CryptoTrack",
+    "companyName": "SkyTech",
+    "id": 10,
+    "description": "CryptoTrack is a modern app by SkyTech that helps users improve their experience in food.",
+    "size": 83,
+    "reviews": 16805,
+    "ratingAvg": 4.2,
+    "downloads": 997789,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 105
+      },
+      {
+        "name": "2 star",
+        "count": 545
+      },
+      {
+        "name": "3 star",
+        "count": 648
+      },
+      {
+        "name": "4 star",
+        "count": 1768
+      },
+      {
+        "name": "5 star",
+        "count": 7610
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app11/400/400",
+    "title": "SoundWave",
+    "companyName": "Visionary Apps",
+    "id": 11,
+    "description": "SoundWave is a modern app by Visionary Apps that helps users improve their experience in food.",
+    "size": 126,
+    "reviews": 14999,
+    "ratingAvg": 3.6,
+    "downloads": 543737,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 486
+      },
+      {
+        "name": "2 star",
+        "count": 705
+      },
+      {
+        "name": "3 star",
+        "count": 747
+      },
+      {
+        "name": "4 star",
+        "count": 2697
+      },
+      {
+        "name": "5 star",
+        "count": 9322
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app12/400/400",
+    "title": "SleepWell",
+    "companyName": "Appify",
+    "id": 12,
+    "description": "SleepWell is a modern app by Appify that helps users improve their experience in communication.",
+    "size": 67,
+    "reviews": 9138,
+    "ratingAvg": 4.8,
+    "downloads": 564911,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 146
+      },
+      {
+        "name": "2 star",
+        "count": 789
+      },
+      {
+        "name": "3 star",
+        "count": 1437
+      },
+      {
+        "name": "4 star",
+        "count": 5685
+      },
+      {
+        "name": "5 star",
+        "count": 7411
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app13/400/400",
+    "title": "DocuScan",
+    "companyName": "SkyTech",
+    "id": 13,
+    "description": "DocuScan is a modern app by SkyTech that helps users improve their experience in food.",
+    "size": 81,
+    "reviews": 22212,
+    "ratingAvg": 4.2,
+    "downloads": 905985,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 127
+      },
+      {
+        "name": "2 star",
+        "count": 549
+      },
+      {
+        "name": "3 star",
+        "count": 1108
+      },
+      {
+        "name": "4 star",
+        "count": 3600
+      },
+      {
+        "name": "5 star",
+        "count": 6152
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app14/400/400",
+    "title": "StoryTime",
+    "companyName": "NextWave Studios",
+    "id": 14,
+    "description": "StoryTime is a modern app by NextWave Studios that helps users improve their experience in communication.",
+    "size": 36,
+    "reviews": 10587,
+    "ratingAvg": 4.7,
+    "downloads": 455750,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 77
+      },
+      {
+        "name": "2 star",
+        "count": 663
+      },
+      {
+        "name": "3 star",
+        "count": 746
+      },
+      {
+        "name": "4 star",
+        "count": 3090
+      },
+      {
+        "name": "5 star",
+        "count": 8815
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app15/400/400",
+    "title": "BudgetBuddy",
+    "companyName": "CodeMind",
+    "id": 15,
+    "description": "BudgetBuddy is a modern app by CodeMind that helps users improve their experience in art.",
+    "size": 31,
+    "reviews": 24968,
+    "ratingAvg": 3.6,
+    "downloads": 470097,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 475
+      },
+      {
+        "name": "2 star",
+        "count": 461
+      },
+      {
+        "name": "3 star",
+        "count": 849
+      },
+      {
+        "name": "4 star",
+        "count": 2491
+      },
+      {
+        "name": "5 star",
+        "count": 4571
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app16/400/400",
+    "title": "StoryTime",
+    "companyName": "BrightDesk",
+    "id": 16,
+    "description": "StoryTime is a modern app by BrightDesk that helps users improve their experience in music.",
+    "size": 124,
+    "reviews": 22766,
+    "ratingAvg": 3.5,
+    "downloads": 679854,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 490
+      },
+      {
+        "name": "2 star",
+        "count": 555
+      },
+      {
+        "name": "3 star",
+        "count": 1132
+      },
+      {
+        "name": "4 star",
+        "count": 1208
+      },
+      {
+        "name": "5 star",
+        "count": 7777
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app17/400/400",
+    "title": "ShopSmart",
+    "companyName": "SkyTech",
+    "id": 17,
+    "description": "ShopSmart is a modern app by SkyTech that helps users improve their experience in sports.",
+    "size": 137,
+    "reviews": 29884,
+    "ratingAvg": 3.9,
+    "downloads": 933923,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 405
+      },
+      {
+        "name": "2 star",
+        "count": 790
+      },
+      {
+        "name": "3 star",
+        "count": 1036
+      },
+      {
+        "name": "4 star",
+        "count": 5536
+      },
+      {
+        "name": "5 star",
+        "count": 8311
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app18/400/400",
+    "title": "CryptoTrack",
+    "companyName": "Appify",
+    "id": 18,
+    "description": "CryptoTrack is a modern app by Appify that helps users improve their experience in shopping.",
+    "size": 49,
+    "reviews": 4224,
+    "ratingAvg": 3.5,
+    "downloads": 300229,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 404
+      },
+      {
+        "name": "2 star",
+        "count": 104
+      },
+      {
+        "name": "3 star",
+        "count": 1064
+      },
+      {
+        "name": "4 star",
+        "count": 4280
+      },
+      {
+        "name": "5 star",
+        "count": 2765
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app19/400/400",
+    "title": "BudgetBuddy",
+    "companyName": "SoftNova",
+    "id": 19,
+    "description": "BudgetBuddy is a modern app by SoftNova that helps users improve their experience in travel.",
+    "size": 79,
+    "reviews": 17052,
+    "ratingAvg": 4.5,
+    "downloads": 695582,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 368
+      },
+      {
+        "name": "2 star",
+        "count": 472
+      },
+      {
+        "name": "3 star",
+        "count": 1199
+      },
+      {
+        "name": "4 star",
+        "count": 1554
+      },
+      {
+        "name": "5 star",
+        "count": 6920
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app20/400/400",
+    "title": "HealthSync",
+    "companyName": "Appify",
+    "id": 20,
+    "description": "HealthSync is a modern app by Appify that helps users improve their experience in music.",
+    "size": 81,
+    "reviews": 22760,
+    "ratingAvg": 3.5,
+    "downloads": 65624,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 494
+      },
+      {
+        "name": "2 star",
+        "count": 155
+      },
+      {
+        "name": "3 star",
+        "count": 1373
+      },
+      {
+        "name": "4 star",
+        "count": 5942
+      },
+      {
+        "name": "5 star",
+        "count": 10727
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app21/400/400",
+    "title": "PetCare",
+    "companyName": "ZenWorks",
+    "id": 21,
+    "description": "PetCare is a modern app by ZenWorks that helps users improve their experience in fitness.",
+    "size": 63,
+    "reviews": 5673,
+    "ratingAvg": 4.0,
+    "downloads": 689157,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 369
+      },
+      {
+        "name": "2 star",
+        "count": 631
+      },
+      {
+        "name": "3 star",
+        "count": 1460
+      },
+      {
+        "name": "4 star",
+        "count": 3298
+      },
+      {
+        "name": "5 star",
+        "count": 10857
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app22/400/400",
+    "title": "Weatherly",
+    "companyName": "Visionary Apps",
+    "id": 22,
+    "description": "Weatherly is a modern app by Visionary Apps that helps users improve their experience in communication.",
+    "size": 116,
+    "reviews": 27417,
+    "ratingAvg": 4.0,
+    "downloads": 745371,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 82
+      },
+      {
+        "name": "2 star",
+        "count": 672
+      },
+      {
+        "name": "3 star",
+        "count": 1318
+      },
+      {
+        "name": "4 star",
+        "count": 4522
+      },
+      {
+        "name": "5 star",
+        "count": 8251
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app23/400/400",
+    "title": "PetCare",
+    "companyName": "PixelCraft Ltd",
+    "id": 23,
+    "description": "PetCare is a modern app by PixelCraft Ltd that helps users improve their experience in music.",
+    "size": 54,
+    "reviews": 14478,
+    "ratingAvg": 3.9,
+    "downloads": 483396,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 371
+      },
+      {
+        "name": "2 star",
+        "count": 394
+      },
+      {
+        "name": "3 star",
+        "count": 750
+      },
+      {
+        "name": "4 star",
+        "count": 4977
+      },
+      {
+        "name": "5 star",
+        "count": 3501
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app24/400/400",
+    "title": "SoundWave",
+    "companyName": "NextWave Studios",
+    "id": 24,
+    "description": "SoundWave is a modern app by NextWave Studios that helps users improve their experience in communication.",
+    "size": 117,
+    "reviews": 4960,
+    "ratingAvg": 4.4,
+    "downloads": 872536,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 286
+      },
+      {
+        "name": "2 star",
+        "count": 704
+      },
+      {
+        "name": "3 star",
+        "count": 1171
+      },
+      {
+        "name": "4 star",
+        "count": 1081
+      },
+      {
+        "name": "5 star",
+        "count": 9171
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app25/400/400",
+    "title": "SoundWave",
+    "companyName": "Appify",
+    "id": 25,
+    "description": "SoundWave is a modern app by Appify that helps users improve their experience in fitness.",
+    "size": 87,
+    "reviews": 1696,
+    "ratingAvg": 5.0,
+    "downloads": 358408,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 176
+      },
+      {
+        "name": "2 star",
+        "count": 543
+      },
+      {
+        "name": "3 star",
+        "count": 860
+      },
+      {
+        "name": "4 star",
+        "count": 4643
+      },
+      {
+        "name": "5 star",
+        "count": 8112
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app26/400/400",
+    "title": "DriveSafe",
+    "companyName": "BrightDesk",
+    "id": 26,
+    "description": "DriveSafe is a modern app by BrightDesk that helps users improve their experience in education.",
+    "size": 108,
+    "reviews": 15118,
+    "ratingAvg": 4.9,
+    "downloads": 642459,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 236
+      },
+      {
+        "name": "2 star",
+        "count": 388
+      },
+      {
+        "name": "3 star",
+        "count": 1415
+      },
+      {
+        "name": "4 star",
+        "count": 4069
+      },
+      {
+        "name": "5 star",
+        "count": 9798
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app27/400/400",
+    "title": "BudgetBuddy",
+    "companyName": "ZenWorks",
+    "id": 27,
+    "description": "BudgetBuddy is a modern app by ZenWorks that helps users improve their experience in health.",
+    "size": 141,
+    "reviews": 9221,
+    "ratingAvg": 4.3,
+    "downloads": 787441,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 417
+      },
+      {
+        "name": "2 star",
+        "count": 277
+      },
+      {
+        "name": "3 star",
+        "count": 1489
+      },
+      {
+        "name": "4 star",
+        "count": 1282
+      },
+      {
+        "name": "5 star",
+        "count": 7668
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app28/400/400",
+    "title": "Weatherly",
+    "companyName": "ZenWorks",
+    "id": 28,
+    "description": "Weatherly is a modern app by ZenWorks that helps users improve their experience in business.",
+    "size": 91,
+    "reviews": 26713,
+    "ratingAvg": 4.1,
+    "downloads": 933496,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 440
+      },
+      {
+        "name": "2 star",
+        "count": 597
+      },
+      {
+        "name": "3 star",
+        "count": 791
+      },
+      {
+        "name": "4 star",
+        "count": 3721
+      },
+      {
+        "name": "5 star",
+        "count": 7956
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app29/400/400",
+    "title": "CryptoTrack",
+    "companyName": "SkyTech",
+    "id": 29,
+    "description": "CryptoTrack is a modern app by SkyTech that helps users improve their experience in sports.",
+    "size": 102,
+    "reviews": 10579,
+    "ratingAvg": 4.6,
+    "downloads": 440137,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 340
+      },
+      {
+        "name": "2 star",
+        "count": 235
+      },
+      {
+        "name": "3 star",
+        "count": 932
+      },
+      {
+        "name": "4 star",
+        "count": 3198
+      },
+      {
+        "name": "5 star",
+        "count": 9540
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app30/400/400",
+    "title": "VisionAR",
+    "companyName": "CodeMind",
+    "id": 30,
+    "description": "VisionAR is a modern app by CodeMind that helps users improve their experience in shopping.",
+    "size": 108,
+    "reviews": 4709,
+    "ratingAvg": 3.8,
+    "downloads": 92786,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 63
+      },
+      {
+        "name": "2 star",
+        "count": 320
+      },
+      {
+        "name": "3 star",
+        "count": 1136
+      },
+      {
+        "name": "4 star",
+        "count": 5993
+      },
+      {
+        "name": "5 star",
+        "count": 5581
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app31/400/400",
+    "title": "StudyPro",
+    "companyName": "SoftNova",
+    "id": 31,
+    "description": "StudyPro is a modern app by SoftNova that helps users improve their experience in sports.",
+    "size": 116,
+    "reviews": 27196,
+    "ratingAvg": 4.6,
+    "downloads": 908396,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 440
+      },
+      {
+        "name": "2 star",
+        "count": 479
+      },
+      {
+        "name": "3 star",
+        "count": 868
+      },
+      {
+        "name": "4 star",
+        "count": 2793
+      },
+      {
+        "name": "5 star",
+        "count": 8537
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app32/400/400",
+    "title": "DriveSafe",
+    "companyName": "BodyLab",
+    "id": 32,
+    "description": "DriveSafe is a modern app by BodyLab that helps users improve their experience in sports.",
+    "size": 73,
+    "reviews": 3617,
+    "ratingAvg": 4.8,
+    "downloads": 812475,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 184
+      },
+      {
+        "name": "2 star",
+        "count": 719
+      },
+      {
+        "name": "3 star",
+        "count": 826
+      },
+      {
+        "name": "4 star",
+        "count": 4920
+      },
+      {
+        "name": "5 star",
+        "count": 7995
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app33/400/400",
+    "title": "QuickCalc",
+    "companyName": "CodeMind",
+    "id": 33,
+    "description": "QuickCalc is a modern app by CodeMind that helps users improve their experience in food.",
+    "size": 101,
+    "reviews": 23276,
+    "ratingAvg": 4.7,
+    "downloads": 966632,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 252
+      },
+      {
+        "name": "2 star",
+        "count": 213
+      },
+      {
+        "name": "3 star",
+        "count": 912
+      },
+      {
+        "name": "4 star",
+        "count": 4939
+      },
+      {
+        "name": "5 star",
+        "count": 7313
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app34/400/400",
+    "title": "TripMate",
+    "companyName": "Appify",
+    "id": 34,
+    "description": "TripMate is a modern app by Appify that helps users improve their experience in shopping.",
+    "size": 59,
+    "reviews": 19750,
+    "ratingAvg": 4.1,
+    "downloads": 530182,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 125
+      },
+      {
+        "name": "2 star",
+        "count": 146
+      },
+      {
+        "name": "3 star",
+        "count": 1386
+      },
+      {
+        "name": "4 star",
+        "count": 2070
+      },
+      {
+        "name": "5 star",
+        "count": 7535
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app35/400/400",
+    "title": "StudyPro",
+    "companyName": "BrightDesk",
+    "id": 35,
+    "description": "StudyPro is a modern app by BrightDesk that helps users improve their experience in gaming.",
+    "size": 144,
+    "reviews": 10240,
+    "ratingAvg": 3.9,
+    "downloads": 66319,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 358
+      },
+      {
+        "name": "2 star",
+        "count": 785
+      },
+      {
+        "name": "3 star",
+        "count": 863
+      },
+      {
+        "name": "4 star",
+        "count": 3361
+      },
+      {
+        "name": "5 star",
+        "count": 7043
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app36/400/400",
+    "title": "PhotoMaster",
+    "companyName": "NextWave Studios",
+    "id": 36,
+    "description": "PhotoMaster is a modern app by NextWave Studios that helps users improve their experience in gaming.",
+    "size": 58,
+    "reviews": 15824,
+    "ratingAvg": 4.0,
+    "downloads": 569491,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 278
+      },
+      {
+        "name": "2 star",
+        "count": 746
+      },
+      {
+        "name": "3 star",
+        "count": 1139
+      },
+      {
+        "name": "4 star",
+        "count": 4073
+      },
+      {
+        "name": "5 star",
+        "count": 2850
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app37/400/400",
+    "title": "ChatLink",
+    "companyName": "BodyLab",
+    "id": 37,
+    "description": "ChatLink is a modern app by BodyLab that helps users improve their experience in shopping.",
+    "size": 150,
+    "reviews": 26791,
+    "ratingAvg": 3.7,
+    "downloads": 77400,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 158
+      },
+      {
+        "name": "2 star",
+        "count": 772
+      },
+      {
+        "name": "3 star",
+        "count": 494
+      },
+      {
+        "name": "4 star",
+        "count": 2036
+      },
+      {
+        "name": "5 star",
+        "count": 10531
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app38/400/400",
+    "title": "QuickCalc",
+    "companyName": "CodeMind",
+    "id": 38,
+    "description": "QuickCalc is a modern app by CodeMind that helps users improve their experience in communication.",
+    "size": 69,
+    "reviews": 24121,
+    "ratingAvg": 4.0,
+    "downloads": 921838,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 243
+      },
+      {
+        "name": "2 star",
+        "count": 679
+      },
+      {
+        "name": "3 star",
+        "count": 1322
+      },
+      {
+        "name": "4 star",
+        "count": 3599
+      },
+      {
+        "name": "5 star",
+        "count": 6776
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app39/400/400",
+    "title": "GardenGrow",
+    "companyName": "PixelCraft Ltd",
+    "id": 39,
+    "description": "GardenGrow is a modern app by PixelCraft Ltd that helps users improve their experience in health.",
+    "size": 35,
+    "reviews": 28558,
+    "ratingAvg": 3.9,
+    "downloads": 588806,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 286
+      },
+      {
+        "name": "2 star",
+        "count": 431
+      },
+      {
+        "name": "3 star",
+        "count": 673
+      },
+      {
+        "name": "4 star",
+        "count": 1726
+      },
+      {
+        "name": "5 star",
+        "count": 9580
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app40/400/400",
+    "title": "DriveSafe",
+    "companyName": "BodyLab",
+    "id": 40,
+    "description": "DriveSafe is a modern app by BodyLab that helps users improve their experience in technology.",
+    "size": 36,
+    "reviews": 24198,
+    "ratingAvg": 3.6,
+    "downloads": 468338,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 191
+      },
+      {
+        "name": "2 star",
+        "count": 247
+      },
+      {
+        "name": "3 star",
+        "count": 855
+      },
+      {
+        "name": "4 star",
+        "count": 5233
+      },
+      {
+        "name": "5 star",
+        "count": 6803
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app41/400/400",
+    "title": "FitJourney",
+    "companyName": "CodeMind",
+    "id": 41,
+    "description": "FitJourney is a modern app by CodeMind that helps users improve their experience in music.",
+    "size": 72,
+    "reviews": 29309,
+    "ratingAvg": 4.9,
+    "downloads": 416455,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 406
+      },
+      {
+        "name": "2 star",
+        "count": 746
+      },
+      {
+        "name": "3 star",
+        "count": 506
+      },
+      {
+        "name": "4 star",
+        "count": 3672
+      },
+      {
+        "name": "5 star",
+        "count": 2708
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app42/400/400",
+    "title": "ChatLink",
+    "companyName": "Appify",
+    "id": 42,
+    "description": "ChatLink is a modern app by Appify that helps users improve their experience in shopping.",
+    "size": 124,
+    "reviews": 3485,
+    "ratingAvg": 3.9,
+    "downloads": 355139,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 417
+      },
+      {
+        "name": "2 star",
+        "count": 384
+      },
+      {
+        "name": "3 star",
+        "count": 583
+      },
+      {
+        "name": "4 star",
+        "count": 3268
+      },
+      {
+        "name": "5 star",
+        "count": 10705
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app43/400/400",
+    "title": "DriveSafe",
+    "companyName": "NextWave Studios",
+    "id": 43,
+    "description": "DriveSafe is a modern app by NextWave Studios that helps users improve their experience in shopping.",
+    "size": 61,
+    "reviews": 7373,
+    "ratingAvg": 4.0,
+    "downloads": 386624,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 108
+      },
+      {
+        "name": "2 star",
+        "count": 784
+      },
+      {
+        "name": "3 star",
+        "count": 780
+      },
+      {
+        "name": "4 star",
+        "count": 2429
+      },
+      {
+        "name": "5 star",
+        "count": 8216
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app44/400/400",
+    "title": "GameZone",
+    "companyName": "Appify",
+    "id": 44,
+    "description": "GameZone is a modern app by Appify that helps users improve their experience in communication.",
+    "size": 98,
+    "reviews": 10898,
+    "ratingAvg": 4.7,
+    "downloads": 831355,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 177
+      },
+      {
+        "name": "2 star",
+        "count": 285
+      },
+      {
+        "name": "3 star",
+        "count": 683
+      },
+      {
+        "name": "4 star",
+        "count": 4068
+      },
+      {
+        "name": "5 star",
+        "count": 8610
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app45/400/400",
+    "title": "HealthSync",
+    "companyName": "BodyLab",
+    "id": 45,
+    "description": "HealthSync is a modern app by BodyLab that helps users improve their experience in finance.",
+    "size": 39,
+    "reviews": 12520,
+    "ratingAvg": 4.2,
+    "downloads": 607521,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 391
+      },
+      {
+        "name": "2 star",
+        "count": 679
+      },
+      {
+        "name": "3 star",
+        "count": 858
+      },
+      {
+        "name": "4 star",
+        "count": 5779
+      },
+      {
+        "name": "5 star",
+        "count": 10358
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app46/400/400",
+    "title": "LangLearn",
+    "companyName": "CodeMind",
+    "id": 46,
+    "description": "LangLearn is a modern app by CodeMind that helps users improve their experience in travel.",
+    "size": 47,
+    "reviews": 13623,
+    "ratingAvg": 4.5,
+    "downloads": 905494,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 356
+      },
+      {
+        "name": "2 star",
+        "count": 653
+      },
+      {
+        "name": "3 star",
+        "count": 1271
+      },
+      {
+        "name": "4 star",
+        "count": 5414
+      },
+      {
+        "name": "5 star",
+        "count": 2643
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app47/400/400",
+    "title": "HealthSync",
+    "companyName": "BrightDesk",
+    "id": 47,
+    "description": "HealthSync is a modern app by BrightDesk that helps users improve their experience in technology.",
+    "size": 77,
+    "reviews": 11186,
+    "ratingAvg": 3.5,
+    "downloads": 586359,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 62
+      },
+      {
+        "name": "2 star",
+        "count": 753
+      },
+      {
+        "name": "3 star",
+        "count": 588
+      },
+      {
+        "name": "4 star",
+        "count": 4196
+      },
+      {
+        "name": "5 star",
+        "count": 8650
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app48/400/400",
+    "title": "TaskFlow",
+    "companyName": "BrightDesk",
+    "id": 48,
+    "description": "TaskFlow is a modern app by BrightDesk that helps users improve their experience in health.",
+    "size": 127,
+    "reviews": 15786,
+    "ratingAvg": 4.4,
+    "downloads": 900184,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 474
+      },
+      {
+        "name": "2 star",
+        "count": 533
+      },
+      {
+        "name": "3 star",
+        "count": 675
+      },
+      {
+        "name": "4 star",
+        "count": 4277
+      },
+      {
+        "name": "5 star",
+        "count": 9027
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app49/400/400",
+    "title": "StoryTime",
+    "companyName": "Visionary Apps",
+    "id": 49,
+    "description": "StoryTime is a modern app by Visionary Apps that helps users improve their experience in shopping.",
+    "size": 108,
+    "reviews": 13286,
+    "ratingAvg": 3.8,
+    "downloads": 658067,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 362
+      },
+      {
+        "name": "2 star",
+        "count": 255
+      },
+      {
+        "name": "3 star",
+        "count": 1388
+      },
+      {
+        "name": "4 star",
+        "count": 5946
+      },
+      {
+        "name": "5 star",
+        "count": 3152
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app50/400/400",
+    "title": "GameZone",
+    "companyName": "NextWave Studios",
+    "id": 50,
+    "description": "GameZone is a modern app by NextWave Studios that helps users improve their experience in fitness.",
+    "size": 86,
+    "reviews": 17133,
+    "ratingAvg": 3.9,
+    "downloads": 606036,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 100
+      },
+      {
+        "name": "2 star",
+        "count": 490
+      },
+      {
+        "name": "3 star",
+        "count": 427
+      },
+      {
+        "name": "4 star",
+        "count": 5810
+      },
+      {
+        "name": "5 star",
+        "count": 6889
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app51/400/400",
+    "title": "SleepWell",
+    "companyName": "SoftNova",
+    "id": 51,
+    "description": "SleepWell is a modern app by SoftNova that helps users improve their experience in sports.",
+    "size": 43,
+    "reviews": 17388,
+    "ratingAvg": 3.8,
+    "downloads": 576893,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 88
+      },
+      {
+        "name": "2 star",
+        "count": 395
+      },
+      {
+        "name": "3 star",
+        "count": 437
+      },
+      {
+        "name": "4 star",
+        "count": 1932
+      },
+      {
+        "name": "5 star",
+        "count": 9270
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app52/400/400",
+    "title": "TaskFlow",
+    "companyName": "NextWave Studios",
+    "id": 52,
+    "description": "TaskFlow is a modern app by NextWave Studios that helps users improve their experience in communication.",
+    "size": 114,
+    "reviews": 9197,
+    "ratingAvg": 4.2,
+    "downloads": 451449,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 112
+      },
+      {
+        "name": "2 star",
+        "count": 231
+      },
+      {
+        "name": "3 star",
+        "count": 451
+      },
+      {
+        "name": "4 star",
+        "count": 1531
+      },
+      {
+        "name": "5 star",
+        "count": 8053
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app53/400/400",
+    "title": "ShopSmart",
+    "companyName": "PixelCraft Ltd",
+    "id": 53,
+    "description": "ShopSmart is a modern app by PixelCraft Ltd that helps users improve their experience in shopping.",
+    "size": 111,
+    "reviews": 28548,
+    "ratingAvg": 4.3,
+    "downloads": 370976,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 174
+      },
+      {
+        "name": "2 star",
+        "count": 276
+      },
+      {
+        "name": "3 star",
+        "count": 1077
+      },
+      {
+        "name": "4 star",
+        "count": 1853
+      },
+      {
+        "name": "5 star",
+        "count": 7619
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app54/400/400",
+    "title": "DriveSafe",
+    "companyName": "Appify",
+    "id": 54,
+    "description": "DriveSafe is a modern app by Appify that helps users improve their experience in communication.",
+    "size": 146,
+    "reviews": 24087,
+    "ratingAvg": 4.8,
+    "downloads": 364386,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 342
+      },
+      {
+        "name": "2 star",
+        "count": 607
+      },
+      {
+        "name": "3 star",
+        "count": 1185
+      },
+      {
+        "name": "4 star",
+        "count": 4434
+      },
+      {
+        "name": "5 star",
+        "count": 11956
+      }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/seed/app55/400/400",
+    "title": "ShopSmart",
+    "companyName": "SkyTech",
+    "id": 55,
+    "description": "ShopSmart is a modern app by SkyTech that helps users improve their experience in food.",
+    "size": 117,
+    "reviews": 3878,
+    "ratingAvg": 3.8,
+    "downloads": 737491,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 392
+      },
+      {
+        "name": "2 star",
+        "count": 523
+      },
+      {
+        "name": "3 star",
+        "count": 1392
+      },
+      {
+        "name": "4 star",
+        "count": 2502
+      },
+      {
+        "name": "5 star",
+        "count": 9838
+      }
+    ]
+  }
+]
