@@ -49,7 +49,7 @@ const AppDetails = () => {
                 <MyChart ratings={ratings}></MyChart>
             </div>
             <div className='py-15 px-5'>
-            <p className='text-white font-bold text-lg'>{description}</p>
+            <p className='text-white text-lg'>{description}</p>
             </div>
                 </div>
             </div>
