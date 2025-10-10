@@ -12,11 +12,11 @@ const AllAppsDetails = () => {
     const { companyName, image, ratingAvg, downloads, reviews, size, ratings, description } = singleAppData;
     return (
         <div className='bg-[#001931]'>
-            <div className='max-w-[1140px] mx-auto'>
+            <div className='max-w-[940px] mx-auto pt-15'>
                     <div className='flex flex-col md:flex-row gap-10 '>
 
                         <div className=''>
-                            <img src={image} alt="" className='ml-1.5 rounded-b-xl' />
+                            <img src={image} alt="" className='ml-1.5 rounded-xl' />
                         </div>
                         <div className='relative flex flex-col justify-between'>
                             <h2 className="card-title text-[#632EE3] mt-15 ml-4"><span className='text-[#627382]'>Developed by : </span>{companyName}</h2>
@@ -50,7 +50,7 @@ const AllAppsDetails = () => {
                 <div className='pt-15'>
                 <MyChart ratings={ratings}></MyChart>
             </div>
-            <div className='py-15'>
+            <div className='py-15 px-5'>
             <p className='text-white font-bold text-2xl'>{description}</p>
             </div>
 
