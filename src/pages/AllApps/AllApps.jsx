@@ -15,7 +15,7 @@ Discover our extensive collection of applications designed to enhance your digit
                 <div className="totalApps">{`(${appsData.appsData.length})`} Apps Found</div>
                 <div className="appSearchBox relative">
                     <span className='absolute top-1/2 left-3 -translate-y-1/2 text-gray-400'><CiSearch /></span>
-                    <input type="text" name="appSearch" id="appSearch" placeholder=' Search Your App' className='input border border-gray-300 focus:outline-none  w-full max-w-xs pl-10' />
+                    <input type="text" name="appSearch" id="appSearch" placeholder=' Search Your App' className=' relative input border border-gray-300 focus:outline-none max-w-xs pl-10' />
                 </div>
              </div>
            <Suspense fallback={<div>Loading...</div>}>

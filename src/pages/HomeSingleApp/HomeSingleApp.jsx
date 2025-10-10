@@ -8,7 +8,7 @@ const HomeSingleApp = ({ app }) => {
     return (
        <Link to={`/appDetails/${id}`}>
         <div>
-            <div className="card bg-base-100 shadow-sm w-65 mx-auto h-full">
+            <div className="card bg-base-100 shadow-sm w-65 mx-auto hover:shadow-lg transition-shadow duration-300 h-full">
   <figure>
     <img
       src={image}

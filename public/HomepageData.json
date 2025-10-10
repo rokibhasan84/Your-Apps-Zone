@@ -1,272 +1,265 @@
 [
   {
-    
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "NoteEase",
-    "companyName": "BrightDesk",
     "id": 1,
-    "description": "NoteEase is a modern app by BrightDesk that helps users improve their experience in gaming.",
-    "size": 33,
-    "reviews": 19552,
-    "ratingAvg": 4.2,
-    "downloads": 940932,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 472
-      },
-      {
-        "name": "2 star",
-        "count": 622
-      },
-      {
-        "name": "3 star",
-        "count": 646
-      },
-      {
-        "name": "4 star",
-        "count": 3493
-      },
-      {
-        "name": "5 star",
-        "count": 5240
-      }
-    ]
-  },
-  {
-   
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "DriveSafe",
-    "companyName": "NextWave Studios",
-    "id": 2,
-    "description": "DriveSafe is a modern app by NextWave Studios that helps users improve their experience in shopping.",
-    "size": 138,
-    "reviews": 26763,
-    "ratingAvg": 4.9,
-    "downloads": 178486,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 259
-      },
-      {
-        "name": "2 star",
-        "count": 227
-      },
-      {
-        "name": "3 star",
-        "count": 710
-      },
-      {
-        "name": "4 star",
-        "count": 4042
-      },
-      {
-        "name": "5 star",
-        "count": 4454
-      }
-    ]
-  },
-  {
-   
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "BudgetBuddy",
-    "companyName": "SoftNova",
-    "id": 3,
-    "description": "BudgetBuddy is a modern app by SoftNova that helps users improve their experience in productivity.",
-    "size": 60,
-    "reviews": 20126,
-    "ratingAvg": 4.2,
-    "downloads": 513448,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 170
-      },
-      {
-        "name": "2 star",
-        "count": 762
-      },
-      {
-        "name": "3 star",
-        "count": 372
-      },
-      {
-        "name": "4 star",
-        "count": 2838
-      },
-      {
-        "name": "5 star",
-        "count": 9926
-      }
-    ]
-  },
-  {
-  
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "CryptoTrack",
-    "companyName": "NextWave Studios",
-    "id": 4,
-    "description": "CryptoTrack is a modern app by NextWave Studios that helps users improve their experience in fitness.",
-    "size": 52,
-    "reviews": 13052,
-    "ratingAvg": 4.2,
-    "downloads": 657422,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 397
-      },
-      {
-        "name": "2 star",
-        "count": 309
-      },
-      {
-        "name": "3 star",
-        "count": 1117
-      },
-      {
-        "name": "4 star",
-        "count": 3022
-      },
-      {
-        "name": "5 star",
-        "count": 2566
-      }
-    ]
-  },
-  {
-    
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "CryptoTrack",
-    "companyName": "BodyLab",
-    "id": 5,
-    "description": "CryptoTrack is a modern app by BodyLab that helps users improve their experience in travel.",
-    "size": 129,
-    "reviews": 16968,
-    "ratingAvg": 4.3,
-    "downloads": 491660,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 408
-      },
-      {
-        "name": "2 star",
-        "count": 701
-      },
-      {
-        "name": "3 star",
-        "count": 448
-      },
-      {
-        "name": "4 star",
-        "count": 4813
-      },
-      {
-        "name": "5 star",
-        "count": 9946
-      }
-    ]
-  },
-  {
-  
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "VisionAR",
-    "companyName": "NextWave Studios",
-    "id": 6,
-    "description": "VisionAR is a modern app by NextWave Studios that helps users improve their experience in education.",
-    "size": 101,
-    "reviews": 3722,
-    "ratingAvg": 4.4,
-    "downloads": 439562,
-    "ratings": [
-      {
-        "name": "1 star",
-        "count": 283
-      },
-      {
-        "name": "2 star",
-        "count": 436
-      },
-      {
-        "name": "3 star",
-        "count": 441
-      },
-      {
-        "name": "4 star",
-        "count": 4270
-      },
-      {
-        "name": "5 star",
-        "count": 8273
-      }
-    ]
-  },
-  {
-    
-    "image": "https://picsum.photos/seed/app7/400/400",
     "title": "FitJourney",
-    "companyName": "NextWave Studios",
-    "id": 7,
-    "description": "FitJourney is a modern app by NextWave Studios that helps users improve their experience in food.",
-    "size": 54,
-    "reviews": 20912,
-    "ratingAvg": 3.7,
-    "downloads": 979914,
+    "companyName": "BodyLab",
+    "image": "https://picsum.photos/seed/FitJourney/400/400",
+    "description": "FitJourney by BodyLab is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nFitJourney integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind FitJourney is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, FitJourney is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, BodyLab ensures that FitJourney delivers reliability, insight, and creativity at every step.",
+    "size": 172,
+    "reviews": 7390,
+    "ratingAvg": 4.5,
+    "downloads": 3615507,
     "ratings": [
       {
         "name": "1 star",
-        "count": 375
+        "count": 3026
       },
       {
         "name": "2 star",
-        "count": 316
+        "count": 3561
       },
       {
         "name": "3 star",
-        "count": 506
+        "count": 8692
       },
       {
         "name": "4 star",
-        "count": 1974
+        "count": 12408
       },
       {
         "name": "5 star",
-        "count": 4904
+        "count": 20252
       }
     ]
   },
   {
-    "image": "https://picsum.photos/seed/app7/400/400",
-    "title": "TripMate",
+    "id": 2,
+    "title": "TaskFlow",
     "companyName": "PixelCraft Ltd",
-    "id": 8,
-    "description": "TripMate is a modern app by PixelCraft Ltd that helps users improve their experience in sports.",
-    "size": 96,
-    "reviews": 20182,
-    "ratingAvg": 4.3,
-    "downloads": 709328,
+    "image": "https://picsum.photos/seed/TaskFlow/400/400",
+    "description": "TaskFlow by PixelCraft Ltd is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nTaskFlow integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind TaskFlow is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, TaskFlow is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, PixelCraft Ltd ensures that TaskFlow delivers reliability, insight, and creativity at every step.",
+    "size": 244,
+    "reviews": 34902,
+    "ratingAvg": 4.6,
+    "downloads": 1432486,
     "ratings": [
       {
         "name": "1 star",
-        "count": 243
+        "count": 3390
       },
       {
         "name": "2 star",
-        "count": 770
+        "count": 4825
       },
       {
         "name": "3 star",
-        "count": 743
+        "count": 5748
       },
       {
         "name": "4 star",
-        "count": 2452
+        "count": 11289
       },
       {
         "name": "5 star",
-        "count": 2411
+        "count": 26041
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "PhotoMaster",
+    "companyName": "BodyLab",
+    "image": "https://picsum.photos/seed/PhotoMaster/400/400",
+    "description": "PhotoMaster by BodyLab is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nPhotoMaster integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind PhotoMaster is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, PhotoMaster is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, BodyLab ensures that PhotoMaster delivers reliability, insight, and creativity at every step.",
+    "size": 90,
+    "reviews": 8942,
+    "ratingAvg": 4.5,
+    "downloads": 3402489,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 2932
+      },
+      {
+        "name": "2 star",
+        "count": 4723
+      },
+      {
+        "name": "3 star",
+        "count": 7422
+      },
+      {
+        "name": "4 star",
+        "count": 11109
+      },
+      {
+        "name": "5 star",
+        "count": 27189
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "NoteEase",
+    "companyName": "SkyTech",
+    "image": "https://picsum.photos/seed/NoteEase/400/400",
+    "description": "NoteEase by SkyTech is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nNoteEase integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind NoteEase is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, NoteEase is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, SkyTech ensures that NoteEase delivers reliability, insight, and creativity at every step.",
+    "size": 116,
+    "reviews": 31698,
+    "ratingAvg": 4.9,
+    "downloads": 242706,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 3122
+      },
+      {
+        "name": "2 star",
+        "count": 4233
+      },
+      {
+        "name": "3 star",
+        "count": 5426
+      },
+      {
+        "name": "4 star",
+        "count": 12537
+      },
+      {
+        "name": "5 star",
+        "count": 27319
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Weatherly",
+    "companyName": "PixelCraft Ltd",
+    "image": "https://picsum.photos/seed/Weatherly/400/400",
+    "description": "Weatherly by PixelCraft Ltd is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nWeatherly integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind Weatherly is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, Weatherly is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, PixelCraft Ltd ensures that Weatherly delivers reliability, insight, and creativity at every step.",
+    "size": 163,
+    "reviews": 3886,
+    "ratingAvg": 4.2,
+    "downloads": 2004738,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 1864
+      },
+      {
+        "name": "2 star",
+        "count": 2038
+      },
+      {
+        "name": "3 star",
+        "count": 3004
+      },
+      {
+        "name": "4 star",
+        "count": 7433
+      },
+      {
+        "name": "5 star",
+        "count": 11260
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "SoundWave",
+    "companyName": "Visionary Apps",
+    "image": "https://picsum.photos/seed/SoundWave/400/400",
+    "description": "SoundWave by Visionary Apps is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nSoundWave integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind SoundWave is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, SoundWave is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, Visionary Apps ensures that SoundWave delivers reliability, insight, and creativity at every step.",
+    "size": 98,
+    "reviews": 3354,
+    "ratingAvg": 4.0,
+    "downloads": 796908,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 3147
+      },
+      {
+        "name": "2 star",
+        "count": 3892
+      },
+      {
+        "name": "3 star",
+        "count": 6909
+      },
+      {
+        "name": "4 star",
+        "count": 11734
+      },
+      {
+        "name": "5 star",
+        "count": 17729
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "ShopSmart",
+    "companyName": "BrightDesk",
+    "image": "https://picsum.photos/seed/ShopSmart/400/400",
+    "description": "ShopSmart by BrightDesk is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nShopSmart integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind ShopSmart is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, ShopSmart is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, BrightDesk ensures that ShopSmart delivers reliability, insight, and creativity at every step.",
+    "size": 116,
+    "reviews": 23902,
+    "ratingAvg": 4.3,
+    "downloads": 3696079,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 3008
+      },
+      {
+        "name": "2 star",
+        "count": 3860
+      },
+      {
+        "name": "3 star",
+        "count": 5512
+      },
+      {
+        "name": "4 star",
+        "count": 9996
+      },
+      {
+        "name": "5 star",
+        "count": 15780
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "QuickCalc",
+    "companyName": "SoftNova",
+    "image": "https://picsum.photos/seed/QuickCalc/400/400",
+    "description": "QuickCalc by SoftNova is a thoughtfully designed application built to deliver a seamless, user-centered experience. It focuses on balancing innovation and practicality, offering a collection of tools that enhance productivity, creativity, and convenience. The interface prioritizes clarity and responsiveness, adapting fluidly across devices while maintaining visual coherence.\n\nQuickCalc integrates several advanced technologies\u2014from real-time analytics and secure cloud synchronization to intelligent personalization. Users benefit from streamlined workflows, reduced friction, and smart automation that adjusts based on context. Every feature is built with accessibility and performance in mind, ensuring stability and efficiency even during heavy use.\n\nBeyond functionality, the team behind QuickCalc is deeply committed to user privacy. All data is encrypted, with transparent permissions and optional cloud backups. The application complies with international standards like GDPR, making it safe for personal and professional use. Updates are frequent and meaningful, continually improving design and performance while incorporating user feedback.\n\nIn essence, QuickCalc is more than a tool\u2014it's a modern platform that grows with its users. Whether you\u2019re managing projects, capturing memories, or improving well-being, SoftNova ensures that QuickCalc delivers reliability, insight, and creativity at every step.",
+    "size": 151,
+    "reviews": 17401,
+    "ratingAvg": 4.0,
+    "downloads": 4579187,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 2863
+      },
+      {
+        "name": "2 star",
+        "count": 3755
+      },
+      {
+        "name": "3 star",
+        "count": 4492
+      },
+      {
+        "name": "4 star",
+        "count": 10259
+      },
+      {
+        "name": "5 star",
+        "count": 21395
       }
     ]
   }

@@ -11,7 +11,7 @@ const Navbar = () => {
   <Link to='/installation'><li>Installation</li></Link>
   </>
     return (
-        <div className="navbar bg-base-100 max-w-[1140px] mx-auto">
+        <div className="navbar bg-base-100 max-w-[1140px] mx-auto items-center">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -27,7 +27,7 @@ const Navbar = () => {
       <img className='w-[25px] md:w-[35px] ' src={MyLogo} alt="" />
     </Link>
     <Link to='/'>
-    <span className="text-md md:text-xl ml-2"><span className='text-[#0BDF74]'>Your </span><span className='text-[#903DE8]'>Apps </span><span className='text-[#FDBA21]'>Zone</span></span>
+    <span className="text-xs md:text-xl ml-2"><span className='text-[#0BDF74]'>Your </span><span className='text-[#903DE8]'>Apps </span><span className='text-[#FDBA21]'>Zone</span></span>
     </Link>
   </div>
   <div className="navbar-center hidden lg:flex">
